@@ -23,7 +23,7 @@
 
 ## 找到我
 
-- **抖音**：`数字游民Zero`（抖音号：`26305005464`）
+- **抖音**：[数字游民Zero](https://www.douyin.com/user/MS4wLjABAAAANxMKRLQmMvqTiRUb2PN7SsKwnBDpMSf4s2KaSE5Giaem8c64lIQJnc77SgQgSqRL)（抖音号：`26305005464`）
 - **公众号**：`开源硅基巡航`（同款赛博小浣熊头像，同步深度拆解与开源更新日志）
 
 ---
